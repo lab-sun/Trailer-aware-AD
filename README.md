@@ -32,7 +32,7 @@ The Docker image uses PyTorch 1.12.0 with CUDA 11.3. The dependency files reflec
 ```bash
 git clone https://github.com/lab-sun/Trailer-aware-AD.git
 cd Trailer-aware-AD
-docker build -f docker/dockerfile -t trailer-aware-ad:local docker
+docker pull labsun/simulator:20250630
 mkdir -p results memory
 docker run -it --gpus all --network host \
   -v "$PWD":/root/Trailer-aware-AD \
